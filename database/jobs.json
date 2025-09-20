@@ -1,0 +1,137 @@
+[
+  {
+    "title": "Senior Python Developer",
+    "description": "We are looking for an experienced Python developer to join our team. You will be responsible for developing and maintaining web applications using Python, Django, and related technologies.",
+    "required_skills": ["python", "django", "postgresql", "git", "docker", "aws", "rest api", "javascript", "html", "css"],
+    "company": "TechCorp Solutions",
+    "location": "İstanbul, Türkiye",
+    "salary_range": "15,000 - 25,000 TL",
+    "experience_level": "Senior (5+ years)"
+  },
+  {
+    "title": "Frontend React Developer",
+    "description": "Join our frontend team to build modern, responsive web applications. We use React, TypeScript, and modern CSS frameworks to create exceptional user experiences.",
+    "required_skills": ["react", "javascript", "typescript", "html", "css", "git", "webpack", "redux", "node.js", "responsive design"],
+    "company": "Digital Innovations",
+    "location": "Ankara, Türkiye",
+    "salary_range": "12,000 - 20,000 TL",
+    "experience_level": "Mid-level (3-5 years)"
+  },
+  {
+    "title": "Full Stack Developer",
+    "description": "We need a versatile developer who can work on both frontend and backend. You'll be working with modern technologies and have the opportunity to learn and grow.",
+    "required_skills": ["javascript", "node.js", "react", "python", "postgresql", "git", "docker", "aws", "rest api", "mongodb"],
+    "company": "StartupXYZ",
+    "location": "İzmir, Türkiye",
+    "salary_range": "10,000 - 18,000 TL",
+    "experience_level": "Mid-level (2-4 years)"
+  },
+  {
+    "title": "Data Scientist",
+    "description": "We're looking for a data scientist to analyze large datasets and build machine learning models. You'll work with Python, pandas, scikit-learn, and cloud platforms.",
+    "required_skills": ["python", "machine learning", "pandas", "numpy", "scikit-learn", "tensorflow", "sql", "statistics", "data analysis", "jupyter"],
+    "company": "DataTech Analytics",
+    "location": "İstanbul, Türkiye",
+    "salary_range": "18,000 - 30,000 TL",
+    "experience_level": "Senior (4+ years)"
+  },
+  {
+    "title": "DevOps Engineer",
+    "description": "Join our DevOps team to manage cloud infrastructure and CI/CD pipelines. You'll work with AWS, Docker, Kubernetes, and automation tools.",
+    "required_skills": ["aws", "docker", "kubernetes", "git", "jenkins", "terraform", "linux", "python", "monitoring", "ci/cd"],
+    "company": "CloudScale Inc",
+    "location": "Remote",
+    "salary_range": "20,000 - 35,000 TL",
+    "experience_level": "Senior (5+ years)"
+  },
+  {
+    "title": "Mobile App Developer (React Native)",
+    "description": "Develop cross-platform mobile applications using React Native. You'll work closely with our design team to create beautiful and functional mobile apps.",
+    "required_skills": ["react native", "javascript", "mobile development", "ios", "android", "git", "redux", "api integration", "firebase", "app store"],
+    "company": "MobileFirst",
+    "location": "İstanbul, Türkiye",
+    "salary_range": "14,000 - 22,000 TL",
+    "experience_level": "Mid-level (3-5 years)"
+  },
+  {
+    "title": "Backend Developer (Node.js)",
+    "description": "Build scalable backend services using Node.js and Express. You'll work with microservices architecture and cloud technologies.",
+    "required_skills": ["node.js", "javascript", "express", "mongodb", "postgresql", "git", "docker", "aws", "microservices", "rest api"],
+    "company": "BackendPro",
+    "location": "Ankara, Türkiye",
+    "salary_range": "13,000 - 21,000 TL",
+    "experience_level": "Mid-level (3-5 years)"
+  },
+  {
+    "title": "UI/UX Designer",
+    "description": "Create intuitive and beautiful user interfaces. You'll work with design tools and collaborate with developers to bring designs to life.",
+    "required_skills": ["figma", "adobe creative suite", "ui design", "ux design", "prototyping", "user research", "html", "css", "responsive design", "design systems"],
+    "company": "Creative Studio",
+    "location": "İzmir, Türkiye",
+    "salary_range": "11,000 - 19,000 TL",
+    "experience_level": "Mid-level (2-4 years)"
+  },
+  {
+    "title": "Product Manager",
+    "description": "Lead product development from conception to launch. You'll work with cross-functional teams and drive product strategy.",
+    "required_skills": ["product management", "agile", "scrum", "analytics", "user research", "project management", "leadership", "communication", "strategy", "roadmapping"],
+    "company": "ProductCo",
+    "location": "İstanbul, Türkiye",
+    "salary_range": "25,000 - 40,000 TL",
+    "experience_level": "Senior (5+ years)"
+  },
+  {
+    "title": "QA Engineer",
+    "description": "Ensure software quality through comprehensive testing. You'll work with automated testing tools and manual testing processes.",
+    "required_skills": ["testing", "selenium", "cypress", "javascript", "python", "git", "api testing", "manual testing", "test automation", "bug tracking"],
+    "company": "QualityAssurance Ltd",
+    "location": "Remote",
+    "salary_range": "10,000 - 16,000 TL",
+    "experience_level": "Mid-level (2-4 years)"
+  },
+  {
+    "title": "Cybersecurity Specialist",
+    "description": "Protect our systems and data from cyber threats. You'll work with security tools and implement best practices.",
+    "required_skills": ["cybersecurity", "penetration testing", "network security", "linux", "python", "git", "vulnerability assessment", "security tools", "incident response", "compliance"],
+    "company": "SecureTech",
+    "location": "İstanbul, Türkiye",
+    "salary_range": "22,000 - 35,000 TL",
+    "experience_level": "Senior (4+ years)"
+  },
+  {
+    "title": "Cloud Solutions Architect",
+    "description": "Design and implement cloud solutions using AWS, Azure, or GCP. You'll work with enterprise clients and lead technical projects.",
+    "required_skills": ["aws", "azure", "cloud architecture", "terraform", "docker", "kubernetes", "python", "git", "microservices", "devops"],
+    "company": "CloudArchitects",
+    "location": "Remote",
+    "salary_range": "30,000 - 50,000 TL",
+    "experience_level": "Senior (6+ years)"
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "description": "Build and deploy machine learning models in production. You'll work with data scientists and software engineers to create ML solutions.",
+    "required_skills": ["python", "machine learning", "tensorflow", "pytorch", "docker", "kubernetes", "aws", "mlops", "data pipelines", "model deployment"],
+    "company": "ML Solutions",
+    "location": "İstanbul, Türkiye",
+    "salary_range": "25,000 - 40,000 TL",
+    "experience_level": "Senior (4+ years)"
+  },
+  {
+    "title": "Technical Writer",
+    "description": "Create technical documentation and user guides. You'll work with development teams to document APIs, processes, and user interfaces.",
+    "required_skills": ["technical writing", "documentation", "markdown", "git", "api documentation", "user guides", "english", "communication", "software development", "tools"],
+    "company": "DocuTech",
+    "location": "Remote",
+    "salary_range": "8,000 - 15,000 TL",
+    "experience_level": "Mid-level (2-4 years)"
+  },
+  {
+    "title": "Sales Engineer",
+    "description": "Bridge the gap between technical and sales teams. You'll work with clients to understand their needs and propose technical solutions.",
+    "required_skills": ["sales", "technical knowledge", "communication", "presentation", "customer relations", "problem solving", "software", "api", "integration", "business"],
+    "company": "TechSales Pro",
+    "location": "İstanbul, Türkiye",
+    "salary_range": "15,000 - 25,000 TL",
+    "experience_level": "Mid-level (3-5 years)"
+  }
+]
